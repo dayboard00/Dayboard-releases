@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.2.21",
-    "versionCode":  26,
-    "size":  2696860,
-    "sha256":  "a7d14ccc13081bb42b075e7739d020bb4e4facdb60e773ae11a26398818fe0f7",
-    "downloadUrl":  "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.21-test/Dayboard-0.2.21-test.apk",
-    "notes":  "Dayboard 테스트 업데이트"
+  "versionName": "0.2.22",
+  "versionCode": 27,
+  "size": 2696860,
+  "sha256": "92cbc8b16fae4d465e6d60da212637973e42205293731c9d9a45e262003ad974",
+  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.22-test/Dayboard-0.2.22-test.apk",
+  "notes": "색상 정보가 없는 공유 일정에서 발생하던 표시 오류를 수정했습니다."
 }
