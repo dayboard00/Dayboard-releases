@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.22",
-  "versionCode": 27,
+  "versionName": "0.2.23",
+  "versionCode": 28,
   "size": 2696860,
-  "sha256": "92cbc8b16fae4d465e6d60da212637973e42205293731c9d9a45e262003ad974",
-  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.22-test/Dayboard-0.2.22-test.apk",
-  "notes": "색상 정보가 없는 공유 일정에서 발생하던 표시 오류를 수정했습니다."
+  "sha256": "1ea05254f23be5bb82ab28114f62c0ebae331f81544cf4a7edc13a9a92d384f7",
+  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.23-test/Dayboard-0.2.23-test.apk",
+  "notes": "공유 일정에 체크리스트 프리셋을 선택해 저장할 때 발생하던 오류를 수정했습니다."
 }
