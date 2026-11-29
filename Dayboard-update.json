@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.23",
-  "versionCode": 28,
+  "versionName": "0.2.24",
+  "versionCode": 29,
   "size": 2696860,
-  "sha256": "1ea05254f23be5bb82ab28114f62c0ebae331f81544cf4a7edc13a9a92d384f7",
-  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.23-test/Dayboard-0.2.23-test.apk",
-  "notes": "공유 일정에 체크리스트 프리셋을 선택해 저장할 때 발생하던 오류를 수정했습니다."
+  "sha256": "49dc6e33d0b4110c6b43cc5877ee3f4f0ea73604de3bb8bf46e4797203c050f0",
+  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.24-test/Dayboard-0.2.24-test.apk",
+  "notes": "공유달력 근무 입력 모드에서 기존 여러 날짜 일정 표시가 근무 표시와 겹치던 현상을 수정했습니다."
 }
