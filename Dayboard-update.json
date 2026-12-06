@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.25",
-  "versionCode": 30,
+  "versionName": "0.2.26",
+  "versionCode": 31,
   "size": 2696860,
-  "sha256": "37657eb0768a2b28b9705d3843c158a336459711d6a819c15d7ea14578a79c73",
-  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.25-test/Dayboard-0.2.25-test.apk",
-  "notes": "근무 입력 중 여러 날짜 일정 막대가 달력을 덮던 문제를 수정했습니다. 날짜 칸마다 근무와 그날 일정을 표시합니다."
+  "sha256": "17d3f02830efde9fb1d7fce058ea91dbb18fa20369c64f0ae7ab371ac7b4efeb",
+  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.26-test/Dayboard-0.2.26-test.apk",
+  "notes": "Dayboard 테스트 업데이트"
 }
