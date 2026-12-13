@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.26",
-  "versionCode": 31,
+  "versionName": "0.2.27",
+  "versionCode": 32,
   "size": 2696860,
-  "sha256": "17d3f02830efde9fb1d7fce058ea91dbb18fa20369c64f0ae7ab371ac7b4efeb",
-  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.26-test/Dayboard-0.2.26-test.apk",
-  "notes": "Dayboard 테스트 업데이트"
+  "sha256": "39edeb60cd4c5c6cb5881c9771156b033ec03273d15525ace273c9cb0c7d14ae",
+  "downloadUrl": "https://github.com/dayboard00/Dayboard-releases/releases/download/v0.2.27-test/Dayboard-0.2.27-test.apk",
+  "notes": "공유 반복 일정 수정 범위를 제목 아래에서 선택하도록 개선하고, 프리셋 저장 화면의 안내 문구·입력란·버튼이 작은 화면에서 잘리지 않도록 조정했습니다."
 }
